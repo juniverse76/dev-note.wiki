@@ -15,3 +15,5 @@ android {
     ...
 }
 </pre>
+  - Applying signing config
+  - add `signingConfig signingConfigs.config` in buildTypes

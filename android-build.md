@@ -2,8 +2,8 @@ Android build related
 
 * Gradle
   - Signing configuration
-<pre>
-android {
+  <pre>
+  android {
     signingConfigs {
         config {
             keyAlias 'appKeyAliasName'
@@ -13,7 +13,7 @@ android {
         }
     }
     ...
-}
-</pre>
+  }
+  </pre>
   - Applying signing config
   - add `signingConfig signingConfigs.config` in buildTypes

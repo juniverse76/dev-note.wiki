@@ -15,5 +15,5 @@ Android build related
     ...
   }
   </pre>
-  - Applying signing config
-  - add `signingConfig signingConfigs.config` in buildTypes
+  - Applying signing config : Add `signingConfig signingConfigs.config` in buildTypes
+  - Enable ProGuard setting : set `minifyEnabled true`

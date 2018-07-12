@@ -17,3 +17,4 @@ Android build related
   </pre>
   - Applying signing config : Add `signingConfig signingConfigs.config` in buildTypes
   - Enable ProGuard setting : set `minifyEnabled true`
+  - pom관련해서 빌드 안될때는 repositories 안에 `google()` 또는 `maven { url "http://jcenter.bintray.com"}` 있는지 확인.

@@ -6,3 +6,5 @@ Unity 개발 노트
 * VuMark
   - VuMark id 가져오기
   - https://developer.vuforia.com/forum/vumarks/get-id-vumark
+* Vuforia target db 관련
+  - https://library.vuforia.com/articles/Solution/How-To-Access-and-Modify-Targets-at-Run-Time.html

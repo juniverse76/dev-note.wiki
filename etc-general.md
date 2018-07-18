@@ -52,3 +52,15 @@
 * 로그 보기
   * 일단은... /opt/tomcat/logs/catalina.out 파일에서 로그들을 읽어올 수 있음...
   * 실시간 보기는 `sudo tail -f /opt/tomcat/logs/catalina.out`
+
+* ssh 관련 유용한 방법
+  * 사전에 테스트 서버에 ssh 키를 등록해놓으면 비번 입력하는 것을 줄일 수 있음.
+    - 관련 사이트 : https://serverfault.com/questions/241588/how-to-automate-ssh-login-with-password
+    - 요약하자면...
+    - 키 생성 (없는 경우) `ssh-keygen -t rsa -b 2048`
+    - 키 등록 `ssh-copy-id noblapp@172.30.1.15`
+    - 윈도우는 ssh-copy-id가 없음 참고-> https://isabelcastillo.com/copy-ssh-public-key-to-server-without-ssh-copy-id
+  * 추가로 sudo 명령시에 password 없애는 방법
+    - `/etc/sudoers` 파일 수정.
+    - `%noblapp        ALL=(ALL)       NOPASSWD: ALL` 추가
+    - 위에서 `noblapp`은 그룹 이름

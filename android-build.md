@@ -24,4 +24,8 @@ Android build related
   - proxy 설정이 있는 위치
     - `~/.gradle/gradle.properties`
     - 각 프로젝트의 gradle.properties
-  - git도 proxy 설정이 있다. `~/.gitconfig`
+  - git도 proxy 설정이 있다.
+    - `~/.gitconfig`
+    - 분명히 이거는 git client가 사용하는 녀석이겠지.
+  - Android Studio에도 proxy 설정이 있다.
+    - 세팅에...

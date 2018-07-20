@@ -18,3 +18,10 @@ Android build related
   - Applying signing config : Add `signingConfig signingConfigs.config` in buildTypes
   - Enable ProGuard setting : set `minifyEnabled true`
   - pom관련해서 빌드 안될때는 repositories 안에 `google()` 또는 `maven { url "http://jcenter.bintray.com"}` 있는지 확인.
+
+* Build Fail 관련
+  - 대부분 timeout 관련 에러는 proxy 때문.
+  - proxy 설정이 있는 위치
+    - `~/.gradle/gradle.properties`
+    - 각 프로젝트의 gradle.properties
+  - git도 proxy 설정이 있다. `~/.gitconfig`

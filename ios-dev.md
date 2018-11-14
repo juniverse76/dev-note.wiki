@@ -23,3 +23,6 @@ app간 연동 방법
         self.window?.rootViewController = initialViewControlleripad
         self.window?.makeKeyAndVisible()
   </pre>
+- Universal Link
+  - 안드로이드의 App Link와 같은거.
+  - http://ohgyun.com/707

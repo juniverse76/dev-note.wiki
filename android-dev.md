@@ -14,3 +14,6 @@
   - rx,ry : 지름. x지름, y지름. 둘다 같으면 원.
   - tx,ty : 종착점.
   - a,b : 설명하기 힘듬.. 위 경로 안 참조.
+* App Link
+  - 웹 도메인을 가진 녀석이 앱도 해당 도메인의 주인으로 설정해서 해당 도메인 열려고 할때, 앱이 있으면 **바로** 앱을 열고, 없으면 브라우저를 여는 방식
+  - 메니페스트 설정 방법 : https://developer.android.com/training/app-links/deep-linking#java

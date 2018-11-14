@@ -17,3 +17,5 @@
 * App Link
   - 웹 도메인을 가진 녀석이 앱도 해당 도메인의 주인으로 설정해서 해당 도메인 열려고 할때, 앱이 있으면 **바로** 앱을 열고, 없으면 브라우저를 여는 방식
   - 메니페스트 설정 방법 : https://developer.android.com/training/app-links/deep-linking#java
+  - App Link 처리 방법 : https://developer.android.com/training/app-links/verify-site-associations
+  - 요약 : 웹서버에 파일 넣어서 검증을 하게 한다. 검증되면 해당 도메인은 앱에 고정이 됨.
